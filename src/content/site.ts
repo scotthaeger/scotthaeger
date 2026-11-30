@@ -149,7 +149,7 @@ export const skills = [
   },
   {
     group: "AI & delivery",
-    items: ["Claude Code", "E2B", "Agent Client Protocol", "Git/GitHub", "Vitest", "Testcontainers", "Playwright", "Codeception", "Sentry", "CI/CD", "Release & rollback planning"],
+    items: ["Claude Code", "E2B", "Agent Client Protocol", "Git/GitHub", "CI/CD", "Release & rollback planning", "Agentic workflows", "Multi-agent orchestration", "Autonomous pipelines", "Quality gates", "Software factory"],
   },
 ];
 
